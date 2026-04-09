@@ -1,0 +1,8 @@
+{
+  "name": "vercel-render-pinger",
+  "version": "1.0.0",
+  "description": "A simple Vercel Cron worker to keep Render free tier services awake",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
